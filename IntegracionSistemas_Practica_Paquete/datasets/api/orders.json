@@ -1,0 +1,163 @@
+{
+  "orders": [
+    {
+      "api_order_id": "AO-1",
+      "user_external_id": "USR-3",
+      "status": "CREATED",
+      "items": [
+        {
+          "sku": "SKU-1",
+          "qty": 3,
+          "price": 32.97
+        },
+        {
+          "sku": "SKU-2",
+          "qty": 2,
+          "price": 35.42
+        }
+      ],
+      "created_at": "2025-01-17T02:12:00Z"
+    },
+    {
+      "api_order_id": "AO-2",
+      "user_external_id": "USR-5",
+      "status": "PAID",
+      "items": [
+        {
+          "sku": "SKU-1",
+          "qty": 1,
+          "price": 35.85
+        }
+      ],
+      "created_at": "2025-04-03T19:20:00Z"
+    },
+    {
+      "api_order_id": "AO-3",
+      "user_external_id": "USR-1",
+      "status": "SHIPPED",
+      "items": [
+        {
+          "sku": "SKU-1",
+          "qty": 3,
+          "price": 20.35
+        },
+        {
+          "sku": "SKU-2",
+          "qty": 3,
+          "price": 20.58
+        },
+        {
+          "sku": "SKU-3",
+          "qty": 2,
+          "price": 61.61
+        }
+      ],
+      "created_at": "2025-07-25T00:16:00Z"
+    },
+    {
+      "api_order_id": "AO-4",
+      "user_external_id": "USR-6",
+      "status": "CANCELLED",
+      "items": [
+        {
+          "sku": "SKU-1",
+          "qty": 2,
+          "price": 110.17
+        },
+        {
+          "sku": "SKU-2",
+          "qty": 3,
+          "price": 111.37
+        }
+      ],
+      "created_at": "2025-01-26T19:38:00Z"
+    },
+    {
+      "api_order_id": "AO-5",
+      "user_external_id": "USR-4",
+      "status": "SHIPPED",
+      "items": [
+        {
+          "sku": "SKU-1",
+          "qty": 3,
+          "price": 19.07
+        },
+        {
+          "sku": "SKU-2",
+          "qty": 1,
+          "price": 46.47
+        },
+        {
+          "sku": "SKU-3",
+          "qty": 2,
+          "price": 46.61
+        }
+      ],
+      "created_at": "2025-07-11T11:13:00Z"
+    },
+    {
+      "api_order_id": "AO-6",
+      "user_external_id": "USR-7",
+      "status": "CANCELLED",
+      "items": [
+        {
+          "sku": "SKU-1",
+          "qty": 1,
+          "price": 99.35
+        },
+        {
+          "sku": "SKU-2",
+          "qty": 1,
+          "price": 48.97
+        }
+      ],
+      "created_at": "2025-01-27T13:24:00Z"
+    },
+    {
+      "api_order_id": "AO-7",
+      "user_external_id": "USR-5",
+      "status": "SHIPPED",
+      "items": [
+        {
+          "sku": "SKU-1",
+          "qty": 3,
+          "price": 48.29
+        }
+      ],
+      "created_at": "2025-02-10T03:58:00Z"
+    },
+    {
+      "api_order_id": "AO-8",
+      "user_external_id": "USR-3",
+      "status": "SHIPPED",
+      "items": [
+        {
+          "sku": "SKU-1",
+          "qty": 2,
+          "price": 10.93
+        }
+      ],
+      "created_at": "2025-07-10T03:29:00Z"
+    },
+    {
+      "api_order_id": "AO-9",
+      "user_external_id": "USR-5",
+      "status": "SHIPPED",
+      "items": [
+        {
+          "sku": "SKU-1",
+          "qty": 3,
+          "price": 56.22
+        }
+      ],
+      "created_at": "2025-08-19T18:22:00Z"
+    },
+    {
+      "api_order_id": "AO-BAD-1",
+      "user_external_id": "USR-999",
+      "status": "PAID",
+      "items": [],
+      "created_at": "2025-15-99T99:99:99Z"
+    }
+  ]
+}

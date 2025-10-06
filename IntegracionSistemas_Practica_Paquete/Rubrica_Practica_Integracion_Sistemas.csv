@@ -1,0 +1,12 @@
+Parte,Criterio,Detalle,Puntos
+A,Esquema/Staging,"Ejecuta script, conexiones correctas",10
+A,Ingesta/Tipado,CSV a staging con tipos correctos,10
+A,Transformaciones,"Derived Column, normalizaciones, order_month",10
+A,Lookups,Validación de claves y tratamiento de no encontrados,10
+A,Errores/Métricas,Redirección a errores y reporte de métricas,10
+A,Carga a DW,Dimensiones y hecho sin duplicados,10
+B,Modelado API,Staging API y mapeos `user_external_id`,7
+B,Carga API,Fact API y registros de inconsistencias,8
+B,Consultas,Conteos por status y % usuarios conocidos,10
+C,Diseño Mensajería,Patrones y políticas (retry/outbox/idem),10
+C,Claridad Informe,"Síntesis, diagramas y recomendaciones",5

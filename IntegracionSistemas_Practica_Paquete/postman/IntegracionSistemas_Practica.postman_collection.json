@@ -1,0 +1,34 @@
+{
+  "info": {
+    "name": "IntegracionSistemas_Practica",
+    "_postman_id": "11111111-2222-3333-4444-555555555555",
+    "description": "Colección de ejemplo para consumir endpoints mock (reemplaza con tu base URL o mock server).",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "item": [
+    {
+      "name": "GET /api/users",
+      "request": {
+        "method": "GET",
+        "url": "{{baseUrl}}/api/users",
+        "description": "Retorna lista de usuarios (usar users.json como referencia)"
+      },
+      "response": []
+    },
+    {
+      "name": "GET /api/orders",
+      "request": {
+        "method": "GET",
+        "url": "{{baseUrl}}/api/orders",
+        "description": "Retorna órdenes (usar orders.json como referencia)"
+      },
+      "response": []
+    }
+  ],
+  "variable": [
+    {
+      "key": "baseUrl",
+      "value": "http://localhost:3000"
+    }
+  ]
+}

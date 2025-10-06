@@ -1,0 +1,46 @@
+{
+  "users": [
+    {
+      "user_external_id": "USR-1",
+      "full_name": "Nombre Apellido 1",
+      "city": "Guayaquil",
+      "email": "user1@example.com"
+    },
+    {
+      "user_external_id": "USR-2",
+      "full_name": "Nombre Apellido 2",
+      "city": "Riobamba",
+      "email": "user2@example.com"
+    },
+    {
+      "user_external_id": "USR-3",
+      "full_name": "Nombre Apellido 3",
+      "city": "Ambato",
+      "email": "user3@example.com"
+    },
+    {
+      "user_external_id": "USR-4",
+      "full_name": "Nombre Apellido 4",
+      "city": "Riobamba",
+      "email": "user4@example.com"
+    },
+    {
+      "user_external_id": "USR-5",
+      "full_name": "Nombre Apellido 5",
+      "city": "Guayaquil",
+      "email": "user5@example.com"
+    },
+    {
+      "user_external_id": "USR-6",
+      "full_name": "Nombre Apellido 6",
+      "city": "Quito",
+      "email": "user6@example.com"
+    },
+    {
+      "user_external_id": "USR-7",
+      "full_name": "Nombre Apellido 7",
+      "city": "Riobamba",
+      "email": "user7@example.com"
+    }
+  ]
+}

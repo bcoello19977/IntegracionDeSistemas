@@ -1,0 +1,11 @@
+customer_id,name,city,segment
+2101,Cliente 2101,Ambato,Retail
+2102,Cliente 2102,Ambato,Online
+2103,Cliente 2103,Quito,Retail
+2104,Cliente 2104,Ambato,Corporativo
+2105,Cliente 2105,Cuenca,Online
+2106,Cliente 2106,Cuenca,Corporativo
+2107,Cliente 2107,Cuenca,Retail
+2108,Cliente 2108,Guayaquil,Corporativo
+2109,Cliente 2109,Riobamba,Corporativo
+2110,Cliente 2110,Quito,Online
